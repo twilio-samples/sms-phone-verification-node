@@ -26,7 +26,7 @@ A full-stack React application with user registration, authentication, and SMS p
 1. Clone this repository and `cd` into it.
 
    ```bash
-   git clone git@github.com:TwilioDevEd/sms-phone-verification-node.git
+   git clone git@github.com:twilio-samples/sms-phone-verification-node.git
    cd sms-phone-verification-node
    ```
 
