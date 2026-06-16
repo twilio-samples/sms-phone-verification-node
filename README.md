@@ -2,9 +2,7 @@
 
 A full-stack React application with user registration, authentication, and SMS phone verification using Twilio Verify. Users create an account, verify their phone number via OTP, and access protected content.
 
-![Register](assets/register.png)
-
-![Verify](assets/verify.png)
+![Demo](assets/demo.png)
 
 ## Set up
 
